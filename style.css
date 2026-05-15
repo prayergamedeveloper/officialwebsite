@@ -466,3 +466,8 @@ img {
     font-size: 2rem;
   }
 }
+
+/* RTL (Arabic) */
+html[dir="rtl"] body {
+  font-family: "Segoe UI", Tahoma, "Geeza Pro", "Arabic Typesetting", sans-serif;
+}
