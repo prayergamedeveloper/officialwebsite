@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prayer Game - 用心打造每一款游戏</title>
-  <meta name="description" content="Prayer Game - 用心打造每一款游戏，致力于为玩家带来独特而难忘的互动体验。">
+  <title>Prayer Game Developer - 用心打造每一款游戏</title>
+  <meta name="description" content="Prayer Game Developer - 用心打造每一款游戏，致力于为玩家带来独特而难忘的互动体验。">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <!-- 导航栏 -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="logo">
-        <span class="logo-icon">&#9670;</span>
-        <span class="logo-text">Prayer Game</span>
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Prayer Game <span>Developer</span></span>
       </a>
       <div class="nav-right">
         <div class="lang-dropdown">
@@ -36,84 +35,87 @@
     </div>
   </nav>
 
-  <!-- Hero 首屏 -->
   <section class="hero" id="hero">
-    <div class="hero-content">
-      <p class="hero-subtitle">Prayer Game</p>
+    <div class="hero-stage" aria-hidden="true">
+      <div class="hero-shape hero-shape-a"></div>
+      <div class="hero-shape hero-shape-b"></div>
+      <div class="hero-shape hero-shape-c"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="hero-brand">Prayer Game Developer</p>
       <h1 class="hero-title">用心打造<br>每一款游戏</h1>
       <p class="hero-desc">我们是一群热爱游戏的创作者，致力于为玩家带来独特而难忘的游戏体验。</p>
-      <a href="#about" class="btn btn-primary">了解更多</a>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">了解更多</a>
+      </div>
     </div>
-    <div class="hero-scroll-hint">
+    <div class="hero-scroll">
+      <span class="hero-scroll-line" aria-hidden="true"></span>
       <span>向下滚动</span>
-      <div class="scroll-arrow"></div>
     </div>
   </section>
 
-  <!-- 关于我们 -->
   <section class="section about" id="about">
     <div class="container">
-      <div class="about-layout">
-        <div class="about-content" data-animate>
+      <div class="about-grid">
+        <div class="about-intro" data-animate>
           <p class="section-label">About Us</p>
-          <h2 class="section-title">关于 Prayer Game</h2>
+          <h2 class="section-title">关于 Prayer Game Developer</h2>
           <p class="about-text">
-            Prayer Game 成立于 2026 年，是一家专注于原创休闲游戏的游戏公司。我们相信好的游戏源于对细节的执着与对创新的追求。
+            Prayer Game Developer 成立于 2026 年，是一家专注于原创休闲游戏的游戏公司。我们相信好的游戏源于对细节的执着与对创新的追求。
           </p>
           <p class="about-text">
             我们用匠心打磨每一处细节，只为给玩家带来最纯粹的游戏体验。
           </p>
         </div>
-        <div class="about-visual" data-animate>
-          <div class="visual-card">
-            <div class="visual-icon">&#9733;</div>
-            <h4>愿景</h4>
-            <p>成为最受玩家喜爱的游戏创作团队</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#9829;</div>
-            <h4>使命</h4>
-            <p>让快乐传递到世界的每一个角落</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#10022;</div>
-            <h4>价值观</h4>
-            <p>品质至上 · 玩家为本 · 持续创新</p>
-          </div>
+        <div class="about-rail" data-animate>
+          <article class="pillar">
+            <span class="pillar-index">01</span>
+            <div>
+              <h3>愿景</h3>
+              <p>成为最受玩家喜爱的游戏创作团队</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">02</span>
+            <div>
+              <h3>使命</h3>
+              <p>让快乐传递到世界的每一个角落</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">03</span>
+            <div>
+              <h3>价值观</h3>
+              <p>品质至上 · 玩家为本 · 持续创新</p>
+            </div>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 联系我们 -->
   <section class="section contact" id="contact">
     <div class="container">
-      <div class="contact-inner" data-animate>
-        <p class="section-label">Contact</p>
-        <h2 class="section-title">联系我们</h2>
-        <p class="contact-text">每一份反馈都是我们前行的动力，期待聆听你的声音。</p>
-        <div class="contact-details">
-          <div class="contact-item">
-            <span class="contact-icon">&#9993;</span>
-            <div>
-              <p class="contact-label">邮箱</p>
-              <p>prayergamedeveloper@outlook.com</p>
-            </div>
-          </div>
+      <div class="contact-layout">
+        <div data-animate>
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">联系我们</h2>
+          <p class="contact-text">每一份反馈都是我们前行的动力，期待聆听你的声音。</p>
+          <a class="contact-email" href="mailto:prayergamedeveloper@outlook.com">prayergamedeveloper@outlook.com</a>
         </div>
-        <div class="contact-join">
-          <h3 class="contact-join-title">加入我们</h3>
-          <p class="contact-text">如果您也怀揣着对游戏的热爱，期望与我们一同打造精彩的作品，欢迎通过邮件与我们取得联系。</p>
+        <div class="contact-side" data-animate>
+          <h3>加入我们</h3>
+          <p>如果您也怀揣着对游戏的热爱，期望与我们一同打造精彩的作品，欢迎通过邮件与我们取得联系。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 页脚 -->
   <footer class="footer">
     <div class="container">
       <div class="footer-bottom">
-        <p>&copy; 2026 Hangzhou Qidian Game Technology Co., Ltd. All rights reserved.</p>
+        <p>&copy; 2026 Prayer Game Developer. All rights reserved.</p>
         <a href="privacy.html" class="footer-link">隐私政策</a>
       </div>
     </div>

@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prayer Game - Crafting Every Game with Heart</title>
-  <meta name="description" content="Prayer Game - An independent game studio dedicated to creating unique and unforgettable interactive experiences.">
+  <title>Prayer Game Developer - Crafting Every Game with Heart</title>
+  <meta name="description" content="Prayer Game Developer - An independent game studio dedicated to creating unique and unforgettable interactive experiences.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navbar -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="logo">
-        <span class="logo-icon">&#9670;</span>
-        <span class="logo-text">Prayer Game</span>
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Prayer Game <span>Developer</span></span>
       </a>
       <div class="nav-right">
         <div class="lang-dropdown">
@@ -36,84 +35,87 @@
     </div>
   </nav>
 
-  <!-- Hero -->
   <section class="hero" id="hero">
-    <div class="hero-content">
-      <p class="hero-subtitle">Prayer Game</p>
+    <div class="hero-stage" aria-hidden="true">
+      <div class="hero-shape hero-shape-a"></div>
+      <div class="hero-shape hero-shape-b"></div>
+      <div class="hero-shape hero-shape-c"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="hero-brand">Prayer Game Developer</p>
       <h1 class="hero-title">Crafting Every<br>Game with Heart</h1>
       <p class="hero-desc">We are a team of passionate game creators, dedicated to bringing players unique and unforgettable gaming experiences.</p>
-      <a href="#about" class="btn btn-primary">Learn More</a>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">Learn More</a>
+      </div>
     </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll Down</span>
-      <div class="scroll-arrow"></div>
+    <div class="hero-scroll">
+      <span class="hero-scroll-line" aria-hidden="true"></span>
+      <span>Scroll</span>
     </div>
   </section>
 
-  <!-- About -->
   <section class="section about" id="about">
     <div class="container">
-      <div class="about-layout">
-        <div class="about-content" data-animate>
+      <div class="about-grid">
+        <div class="about-intro" data-animate>
           <p class="section-label">About Us</p>
-          <h2 class="section-title">About Prayer Game</h2>
+          <h2 class="section-title">About Prayer Game Developer</h2>
           <p class="about-text">
-            Founded in 2026, Prayer Game is a game company dedicated to original casual games. We believe great games are born from an obsession with detail and a relentless pursuit of innovation.
+            Founded in 2026, Prayer Game Developer is a game company dedicated to original casual games. We believe great games are born from an obsession with detail and a relentless pursuit of innovation.
           </p>
           <p class="about-text">
             We pour our heart into perfecting every detail, all to deliver the purest gaming experience to our players.
           </p>
         </div>
-        <div class="about-visual" data-animate>
-          <div class="visual-card">
-            <div class="visual-icon">&#9733;</div>
-            <h4>Vision</h4>
-            <p>To become the most beloved game creation team among players</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#9829;</div>
-            <h4>Mission</h4>
-            <p>Spreading joy to every corner of the world</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#10022;</div>
-            <h4>Values</h4>
-            <p>Quality First · Player-Centric · Continuous Innovation</p>
-          </div>
+        <div class="about-rail" data-animate>
+          <article class="pillar">
+            <span class="pillar-index">01</span>
+            <div>
+              <h3>Vision</h3>
+              <p>To become the most beloved game creation team among players</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">02</span>
+            <div>
+              <h3>Mission</h3>
+              <p>Spreading joy to every corner of the world</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">03</span>
+            <div>
+              <h3>Values</h3>
+              <p>Quality First · Player-Centric · Continuous Innovation</p>
+            </div>
+          </article>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact -->
   <section class="section contact" id="contact">
     <div class="container">
-      <div class="contact-inner" data-animate>
-        <p class="section-label">Contact</p>
-        <h2 class="section-title">Get in Touch</h2>
-        <p class="contact-text">Every piece of feedback fuels our journey forward. We'd love to hear your voice.</p>
-        <div class="contact-details">
-          <div class="contact-item">
-            <span class="contact-icon">&#9993;</span>
-            <div>
-              <p class="contact-label">Email</p>
-              <p>prayergamedeveloper@outlook.com</p>
-            </div>
-          </div>
+      <div class="contact-layout">
+        <div data-animate>
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="contact-text">Every piece of feedback fuels our journey forward. We'd love to hear your voice.</p>
+          <a class="contact-email" href="mailto:prayergamedeveloper@outlook.com">prayergamedeveloper@outlook.com</a>
         </div>
-        <div class="contact-join">
-          <h3 class="contact-join-title">Join Us</h3>
-          <p class="contact-text">If you share our passion for games and would love to create something amazing together, feel free to reach out via email.</p>
+        <div class="contact-side" data-animate>
+          <h3>Join Us</h3>
+          <p>If you share our passion for games and would love to create something amazing together, feel free to reach out via email.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-bottom">
-        <p>&copy; 2026 Hangzhou Qidian Game Technology Co., Ltd. All rights reserved.</p>
+        <p>&copy; 2026 Prayer Game Developer. All rights reserved.</p>
         <a href="privacy.html" class="footer-link">Privacy Policy</a>
       </div>
     </div>

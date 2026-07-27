@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prayer Game — 真心を込めて、一つひとつのゲームを</title>
-  <meta name="description" content="Prayer Game — ユニークで忘れられないインタラクティブ体験を届けるインディーゲームスタジオです。">
+  <title>Prayer Game Developer — 真心を込めて、一つひとつのゲームを</title>
+  <meta name="description" content="Prayer Game Developer — ユニークで忘れられないインタラクティブ体験を届けるインディーゲームスタジオです。">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="#hero" class="logo">
-        <span class="logo-icon">&#9670;</span>
-        <span class="logo-text">Prayer Game</span>
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">Prayer Game <span>Developer</span></span>
       </a>
       <div class="nav-right">
         <div class="lang-dropdown">
-          <button class="lang-switch" id="langToggle">日本語 &#9662;</button>
+          <button class="lang-switch" id="langToggle">JA &#9662;</button>
           <div class="lang-menu" id="langMenu">
             <a href="../index.html" class="lang-option">English</a>
             <a href="../zh/index.html" class="lang-option">中文</a>
@@ -36,47 +36,60 @@
   </nav>
 
   <section class="hero" id="hero">
-    <div class="hero-content">
-      <p class="hero-subtitle">Prayer Game</p>
+    <div class="hero-stage" aria-hidden="true">
+      <div class="hero-shape hero-shape-a"></div>
+      <div class="hero-shape hero-shape-b"></div>
+      <div class="hero-shape hero-shape-c"></div>
+    </div>
+    <div class="hero-copy">
+      <p class="hero-brand">Prayer Game Developer</p>
       <h1 class="hero-title">真心を込めて、<br>一つひとつのゲームを</h1>
       <p class="hero-desc">私たちはゲームづくりに情熱を注ぐチームです。プレイヤーの皆さまに、かけがえのない体験をお届けします。</p>
-      <a href="#about" class="btn btn-primary">詳しく見る</a>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">詳しく見る</a>
+      </div>
     </div>
-    <div class="hero-scroll-hint">
+    <div class="hero-scroll">
+      <span class="hero-scroll-line" aria-hidden="true"></span>
       <span>下にスクロール</span>
-      <div class="scroll-arrow"></div>
     </div>
   </section>
 
   <section class="section about" id="about">
     <div class="container">
-      <div class="about-layout">
-        <div class="about-content" data-animate>
+      <div class="about-grid">
+        <div class="about-intro" data-animate>
           <p class="section-label">私たちについて</p>
-          <h2 class="section-title">Prayer Game について</h2>
+          <h2 class="section-title">Prayer Game Developer について</h2>
           <p class="about-text">
-            Prayer Game は2026年に設立された、オリジナルのカジュアルゲームに取り組むゲーム会社です。細部へのこだわりと、絶え間ないイノベーションへの追求から、良いゲームが生まれると信じています。
+            Prayer Game Developer は2026年に設立された、オリジナルのカジュアルゲームに取り組むゲーム会社です。細部へのこだわりと、絶え間ないイノベーションへの追求から、良いゲームが生まれると信じています。
           </p>
           <p class="about-text">
             一つひとつのディテールを磨き上げ、プレイヤーの皆さまに最も純粋なプレイ体験を届けるために、真心を込めて取り組んでいます。
           </p>
         </div>
-        <div class="about-visual" data-animate>
-          <div class="visual-card">
-            <div class="visual-icon">&#9733;</div>
-            <h4>ビジョン</h4>
-            <p>プレイヤーから最も愛されるゲーム制作チームになること</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#9829;</div>
-            <h4>ミッション</h4>
-            <p>世界中のあらゆる場所に、楽しさを届けること</p>
-          </div>
-          <div class="visual-card">
-            <div class="visual-icon">&#10022;</div>
-            <h4>バリュー</h4>
-            <p>品質第一 · プレイヤー中心 · 継続的なイノベーション</p>
-          </div>
+        <div class="about-rail" data-animate>
+          <article class="pillar">
+            <span class="pillar-index">01</span>
+            <div>
+              <h3>ビジョン</h3>
+              <p>プレイヤーから最も愛されるゲーム制作チームになること</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">02</span>
+            <div>
+              <h3>ミッション</h3>
+              <p>世界中のあらゆる場所に、楽しさを届けること</p>
+            </div>
+          </article>
+          <article class="pillar">
+            <span class="pillar-index">03</span>
+            <div>
+              <h3>バリュー</h3>
+              <p>品質第一 · プレイヤー中心 · 継続的なイノベーション</p>
+            </div>
+          </article>
         </div>
       </div>
     </div>
@@ -84,22 +97,16 @@
 
   <section class="section contact" id="contact">
     <div class="container">
-      <div class="contact-inner" data-animate>
-        <p class="section-label">お問い合わせ</p>
-        <h2 class="section-title">ご連絡ください</h2>
-        <p class="contact-text">いただいたフィードバックは、私たちの前進の原動力です。ぜひお声をお聞かせください。</p>
-        <div class="contact-details">
-          <div class="contact-item">
-            <span class="contact-icon">&#9993;</span>
-            <div>
-              <p class="contact-label">メール</p>
-              <p>prayergamedeveloper@outlook.com</p>
-            </div>
-          </div>
+      <div class="contact-layout">
+        <div data-animate>
+          <p class="section-label">お問い合わせ</p>
+          <h2 class="section-title">ご連絡ください</h2>
+          <p class="contact-text">いただいたフィードバックは、私たちの前進の原動力です。ぜひお声をお聞かせください。</p>
+          <a class="contact-email" href="mailto:prayergamedeveloper@outlook.com">prayergamedeveloper@outlook.com</a>
         </div>
-        <div class="contact-join">
-          <h3 class="contact-join-title">採用・協業</h3>
-          <p class="contact-text">ゲームへの情熱を共有し、一緒に素晴らしい作品をつくりたい方は、メールにてお気軽にご連絡ください。</p>
+        <div class="contact-side" data-animate>
+          <h3>採用・協業</h3>
+          <p>ゲームへの情熱を共有し、一緒に素晴らしい作品をつくりたい方は、メールにてお気軽にご連絡ください。</p>
         </div>
       </div>
     </div>
@@ -108,7 +115,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-bottom">
-        <p>&copy; 2026 Hangzhou Qidian Game Technology Co., Ltd. All rights reserved.</p>
+        <p>&copy; 2026 Prayer Game Developer. All rights reserved.</p>
         <a href="privacy.html" class="footer-link">プライバシーポリシー</a>
       </div>
     </div>

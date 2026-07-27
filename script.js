@@ -1,16 +1,14 @@
-// ========================================
-// Prayer Game - Interactive Scripts
-// ========================================
+// Prayer Game Developer — site interactions
 
 document.addEventListener('DOMContentLoaded', () => {
-  // --- Navbar scroll effect ---
   const navbar = document.getElementById('navbar');
 
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 50);
-  });
+  const onScroll = () => {
+    if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 40);
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
 
-  // --- Language dropdown ---
   const langToggle = document.getElementById('langToggle');
   const langMenu = document.getElementById('langMenu');
 
@@ -19,28 +17,38 @@ document.addEventListener('DOMContentLoaded', () => {
       e.stopPropagation();
       langMenu.classList.toggle('open');
     });
-
-    document.addEventListener('click', () => {
-      langMenu.classList.remove('open');
-    });
+    document.addEventListener('click', () => langMenu.classList.remove('open'));
   }
 
-  // --- Scroll animations (Intersection Observer) ---
   const animatedElements = document.querySelectorAll('[data-animate]');
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry, index) => {
-        if (entry.isIntersecting) {
-          setTimeout(() => {
-            entry.target.classList.add('visible');
-          }, index * 100);
+  if (animatedElements.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('visible');
           observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.15, rootMargin: '0px 0px -50px 0px' }
-  );
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    animatedElements.forEach((el) => observer.observe(el));
+  }
 
-  animatedElements.forEach(el => observer.observe(el));
+  const stage = document.querySelector('.hero-stage');
+  if (stage && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let ticking = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          stage.style.transform = `translate3d(0, ${window.scrollY * 0.12}px, 0)`;
+          ticking = false;
+        });
+      },
+      { passive: true }
+    );
+  }
 });
